@@ -9,18 +9,18 @@ author_profile: true
 ### Journal Articles
 
 1. **R. Nusrat**, M. R. Rahman, I. J. Riya, and M. Faisal, "Age-Robust Stroke Detection and Paretic-Side Identification Using Nasolabial Fold Asymmetry and Clinical Data," *IEEE Journal of Biomedical and Health Informatics*, under review, 2026.
-2. **R. Nusrat**, M. S. Raihan, S. M. R. Rahman, H. Saha, and S. S. Ahbab, "A Low-Cost Integrated Motorcycle Theft Detection and Monitoring System Using Arduino, ESP32-CAM, and GSM/GPS Technologies," *Journal of the Electrical and Electronic Engineering Division, Institution of Engineers, Bangladesh (IEB)*, accepted, 2026.
+2. **R. Nusrat** and M. A. Haque, "Device, Protocol and Demographic Confounding in Smartwatch-Based Parkinson's Disease Classification: A Confound-Controlled Re-Analysis of the PADS Dataset," *Computers in Biology and Medicine* (Elsevier), under review, 2026. [[Code]](https://github.com/raisa-nusrat/pads-confounding)
+3. **R. Nusrat**, M. S. Raihan, S. M. R. Rahman, H. Saha, and S. S. Ahbab, "A Low-Cost Integrated Motorcycle Theft Detection and Monitoring System Using Arduino, ESP32-CAM, and GSM/GPS Technologies," *Journal of the Electrical and Electronic Engineering Division, Institution of Engineers, Bangladesh (IEB)*, accepted, 2026.
 
 ### Conference Papers
 
 1. **R. Nusrat**, "When Scale Flips the Answer: Corridor-Level Deep Reinforcement Learning for Traffic Signal Control on a Simulated Dhaka Arterial," *AABEA 2026 Biennial Convention*; abstract accepted for proceedings, full paper under review.
-2. **R. Nusrat**, "Rare-Attack Blindness in Federated Intrusion Detection for the Internet of Medical Things," *14th International Conference on Electrical and Computer Engineering (ICECE 2026)*, Dhaka, under review.
+2. **R. Nusrat**, "Rare-Attack Blindness in Federated Intrusion Detection for the Internet of Medical Things," *14th International Conference on Electrical and Computer Engineering (ICECE 2026)*, BUET, Dhaka, Dec 2026; presented (oral), to appear in *IEEE Xplore*.
 
 ### Manuscripts in Preparation
 
 1. **R. Nusrat** et al., "Differentiating stroke from ALS using facial-motion asymmetry on the Toronto NeuroFace dataset."
-2. **R. Nusrat** et al., "Parkinson's disease detection using the PADS smartwatch dataset."
-3. **R. Nusrat**, A. Hamim, M. Fahim, M. J. Hasan, and A. Hasan, "HIVE-R: Bio-inspired and visual odometry based drone for rescue operations in GPS-denied environments."
+2. **R. Nusrat**, A. Hamim, M. Fahim, M. J. Hasan, and A. Hasan, "HIVE-R: Bio-inspired and visual odometry based drone for rescue operations in GPS-denied environments."
 
 ## Undergraduate Thesis
 
@@ -38,6 +38,29 @@ After the thesis, I expanded the dataset to 181 inpatients for the journal versi
 
 **Multimodal Stroke Detection Using Facial Imaging and Blood Biomarker Analysis**  
 Approved by the BUET Ethical Review Committee (Ref. BUET/ERC/2026/01). Supported by the Basic Research Grant, RISE, BUET.
+
+## Ongoing Research
+
+**Telling Stroke from ALS Using Facial Motion**  
+With Dr. Mohammad Faisal, Professor, Department of EEE, BUET  
+Manuscript in preparation
+
+Stroke often weakens one side of the face, while ALS tends to affect both sides. Using videos from the Toronto NeuroFace dataset, I am measuring how the left and right sides of the face move during oro-facial gestures, to tell post-stroke patients apart from people with ALS and healthy controls.
+
+## Wearable Sensing Research
+
+**Confounding in Smartwatch-Based Parkinson's Disease Classification**  
+With Dr. Mohammad Ariful Haque, Professor, Department of EEE, BUET  
+Under review at *Computers in Biology and Medicine* · [Code](https://github.com/raisa-nusrat/pads-confounding)
+
+Smartwatch studies often report high accuracy for detecting Parkinson's disease. I re-analyzed the public PADS dataset (469 people, a watch on each wrist, 11 tasks) to check what these models really learn. In healthy controls alone, the movement signal predicted the watch model with an AUC of 0.93, and it also carried sex and age. Under full sex, age and device control, Parkinson's vs. other movement disorders fell from an AUC of 0.75 to 0.70, while Parkinson's vs. healthy controls (0.89) and Parkinson's vs. essential tremor (0.90) held. Four tremor markers built on PADS kept their performance on a separate cohort, PD-BioStampRC21 (AUC 0.74).
+
+## Security Research
+
+**Rare-Attack Blindness in Federated Intrusion Detection for the Internet of Medical Things**  
+Presented (oral) at ICECE 2026, BUET
+
+I trained an intrusion detection model with federated learning across 20 gateways on the CICIoMT2024 dataset, where each gateway sees very different traffic. Overall accuracy with FedAvg was 98.7%, but the F1-score for rare OS-scan attacks dropped from 0.559 to 0.086. Balanced local sampling recovered 55% of this gap.
 
 ## Independent Research
 

@@ -22,4 +22,4 @@ Parkinson's disease affects speech, walking, and fine motor control. This projec
 
 ![Age distribution of participants](/images/pd-age.jpg)
 
-This work is now being developed into a paper using the PADS smartwatch dataset.
+This course project led to my later research on the PADS smartwatch dataset with Dr. Mohammad Ariful Haque, now under review at *Computers in Biology and Medicine*. See the [Research](/research/) page.

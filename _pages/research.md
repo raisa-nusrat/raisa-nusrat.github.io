@@ -4,6 +4,8 @@ title: "Research"
 author_profile: true
 ---
 
+My research covers four areas: medical AI, IoT security, reinforcement learning and robotics. My publications come first, followed by a short summary of each project.
+
 ## Publications
 
 ### Journal Articles
@@ -37,7 +39,8 @@ After the thesis, I expanded the dataset to 181 inpatients for the journal versi
 ## Ongoing Clinical Study
 
 **Multimodal Stroke Detection Using Facial Imaging and Blood Biomarker Analysis**  
-Approved by the BUET Ethical Review Committee (Ref. BUET/ERC/2026/01). Supported by the Basic Research Grant, RISE, BUET.
+Principal Investigator: Dr. Mohammad Faisal, Professor, Department of EEE, BUET  
+Approved by the BUET Ethical Review Committee (Ref. BUET/ERC/2026/01). Supported by the Basic Research Grant, RISE, BUET. I wrote the study protocol.
 
 ## Ongoing Research
 
@@ -62,7 +65,14 @@ Presented (oral) at ICECE 2026, BUET
 
 I trained an intrusion detection model with federated learning across 20 gateways on the CICIoMT2024 dataset, where each gateway sees very different traffic. Overall accuracy with FedAvg was 98.7%, but the F1-score for rare OS-scan attacks dropped from 0.559 to 0.086. Balanced local sampling recovered 55% of this gap.
 
-## Independent Research
+## Robotics Research
 
-**Deep Reinforcement Learning for Traffic Signal Control**  
+**HIVE-R: Bio-Inspired Rescue Drone for GPS-Denied Environments**  
+Team project, Robotics and Automation course, BUET · Manuscript in preparation (first author)
+
+Floods, earthquakes and building collapses often leave GPS unavailable, which stops conventional rescue drones. HIVE-R borrows the structure of a honeybee colony: several drones search an area and report victim locations to a ground station. Each drone finds its position with camera-IMU visual odometry instead of GPS, and detects people with YOLOv8-Nano trained with fuzzy augmentation for blur, smoke and low light. I led the hardware integration (Pixhawk and Raspberry Pi) and wrote the visual odometry code. See the [project page](/portfolio/01-hive-r/) for figures.
+
+## Reinforcement Learning Research
+
+**Deep Reinforcement Learning for Traffic Signal Control** (independent work)  
 Built a five-junction Dhaka corridor in SUMO and trained a shared-policy deep Q-network. Under saturated traffic, it cut arterial delay by 60% and cross-street delay by 41% compared with fixed-time control.

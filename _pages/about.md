@@ -7,9 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-I am an Electrical and Electronic Engineering graduate from Bangladesh University of Engineering and Technology (BUET) working on **trustworthy multimodal AI for neurological diagnosis**. Building on my undergraduate thesis, I expanded a clinical dataset from hospital records in Dhaka to 181 inpatients and showed that nasolabial fold asymmetry detects stroke independently of age and identifies the paretic side (paper under review at *IEEE Journal of Biomedical and Health Informatics*). I am now leading an ethics-approved clinical study (BUET ERC, Ref. BUET/ERC/2026/01), funded by a RISE Basic Research Grant, that combines facial imaging with blood biomarkers.
+I am an Electrical and Electronic Engineering graduate from Bangladesh University of Engineering and Technology (BUET) working on **trustworthy machine learning**. I build models and then test whether they still work on new data, new devices and real-world conditions. My work covers medical AI, IoT security, reinforcement learning and robotics.
 
-With Dr. Mohammad Ariful Haque, I re-analyzed a public smartwatch dataset for Parkinson's disease. I showed that the movement signal also reveals the watch model, sex and age, and measured how much disease signal remains when these are controlled (paper under review at *Computers in Biology and Medicine*). I am also using facial movement videos from the Toronto NeuroFace dataset to tell stroke apart from ALS.
+**Medical AI.** My undergraduate thesis with Dr. Mohammad Faisal used a clinical dataset from hospital records in Dhaka, which I later expanded to 181 inpatients. I showed that nasolabial fold asymmetry detects stroke independently of age and identifies the paretic side (under review at *IEEE Journal of Biomedical and Health Informatics*). With Dr. Mohammad Ariful Haque, I showed that smartwatch signals used for Parkinson's detection also reveal the watch model, sex and age, and measured how much disease signal remains when these are controlled (under review at *Computers in Biology and Medicine*). With Dr. Faisal, I am now using facial movement videos from the Toronto NeuroFace dataset to tell stroke apart from ALS. I also wrote the protocol for an ethics-approved clinical study that combines facial imaging with blood biomarkers (BUET ERC, Ref. BUET/ERC/2026/01; Principal Investigator: Dr. Mohammad Faisal; funded by a RISE Basic Research Grant).
+
+**IoT security.** I showed that a federated intrusion detection model for medical IoT can reach 98.7% overall accuracy while failing on rare attacks (sole author, oral presentation at ICECE 2026).
+
+**Reinforcement learning and robotics.** I trained deep reinforcement learning agents to control traffic signals on a simulated Dhaka corridor. For HIVE-R, a bio-inspired rescue drone for GPS-denied environments, I led hardware integration and wrote the visual odometry code.
 
 **I am seeking a PhD position starting Fall 2027.**
 
@@ -38,29 +42,37 @@ The full list, thesis details, and manuscripts in preparation are on the [Resear
 
 ## Research Interests
 
-- Deep Learning for Medical Imaging
-- Facial Analysis for Neurological Disorder Detection (stroke, ALS, Parkinson's disease)
-- Multimodal Clinical AI (imaging + clinical data fusion)
-- Explainable and Generalizable Healthcare AI
-- Bio-Inspired Robotics and Autonomous Systems
+- Trustworthy and Explainable Machine Learning (robustness, confounding, generalization)
+- Medical AI and Computer Vision (stroke, ALS, Parkinson's disease)
+- Federated Learning and IoT Security
+- Reinforcement Learning and Multi-Agent Systems
+- Robotics and Edge AI (autonomous drones)
 
 ## Selected Projects
 
-**Stroke Detection from Facial Asymmetry and Clinical Data** (Undergraduate Thesis)  
+**Stroke Detection from Facial Asymmetry and Clinical Data** (Undergraduate Thesis, supervised by Dr. Mohammad Faisal)  
 *PyTorch, EfficientNet-B0, explainable AI*  
 Siamese network comparing left and right facial regions around the nasolabial folds, fused with a model on 38 routine laboratory features, and tested on held-out external patients.
 
-**Stroke vs. ALS from Facial Motion** (in progress, with Dr. Mohammad Faisal)  
-*Toronto NeuroFace dataset, video analysis*  
-Measuring left-right asymmetry of facial movement during oro-facial gestures to tell post-stroke patients apart from people with ALS.
+**Federated Intrusion Detection for Medical IoT** (sole author, ICECE 2026)  
+*Python, federated learning*  
+Intrusion detection trained across 20 gateways that see very different traffic (CICIoMT2024). Overall accuracy was 98.7%, but the F1-score for rare OS-scan attacks fell from 0.559 to 0.086; balanced local sampling recovered 55% of the gap.
+
+**HIVE-R: Bio-Inspired Rescue Drone for GPS-Denied Environments**  
+*Pixhawk, Raspberry Pi, YOLOv8*  
+Swarm-inspired drone using camera-IMU visual odometry for navigation and YOLOv8-Nano human detection with fuzzy augmentation for low-visibility conditions. I led hardware integration and wrote the visual odometry code.
 
 **Confounding in Smartwatch-Based Parkinson's Detection** (with Dr. Mohammad Ariful Haque)  
 *Python, scikit-learn, signal processing*  
 Re-analysis of the PADS dataset (469 people, two wrists, 11 tasks). The movement signal predicted the watch model with AUC 0.93. Under full sex, age and device control, Parkinson's vs. other disorders fell from AUC 0.75 to 0.70, while Parkinson's vs. healthy controls held at 0.89.
 
-**HIVE-R: Bio-Inspired Rescue Drone for GPS-Denied Environments**  
-*Pixhawk, Raspberry Pi, YOLOv8*  
-Swarm-inspired drone using camera-IMU visual odometry for navigation and YOLOv8-Nano human detection with fuzzy augmentation for low-visibility conditions.
+**Deep Reinforcement Learning for Traffic Signal Control** (independent work)  
+*SUMO, deep Q-network*  
+Shared-policy DQN on a simulated five-junction Dhaka corridor. Under saturated traffic, it cut arterial delay by 60% and cross-street delay by 41% compared with fixed-time control.
+
+**Stroke vs. ALS from Facial Motion** (in progress, with Dr. Mohammad Faisal)  
+*Toronto NeuroFace dataset, video analysis*  
+Measuring left-right asymmetry of facial movement during oro-facial gestures to tell post-stroke patients apart from people with ALS.
 
 **Motorcycle Theft Detection and Monitoring System**  
 *Arduino, ESP32-CAM, GSM/GPS*  
